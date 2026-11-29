@@ -775,8 +775,7 @@ jobs:
             && needs.summarize.outputs.success == 'true'
             && github.event.pull_request.commits == 1
           }}
-        # TODO: Pin to evaluate-automerge-v1.2.0 when composite-actions#314 is released. Do not merge before that.
-        uses: oslokommune/composite-actions/evaluate-automerge@3adfc117b194eae2796f66d7c0678c7f53bddb20 # main, unreleased
+        uses: oslokommune/composite-actions/evaluate-automerge@d6b01aeb070c0b100aed6c09156fc50cfa93f1a4 # evaluate-automerge-v1.2.0
         with:
           rules: ${{ inputs.pr-automerge-rules }}
           stack-results: ${{ needs.summarize.outputs.stack-results }}
