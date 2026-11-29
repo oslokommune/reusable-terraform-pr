@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.12.0](https://github.com/oslokommune/reusable-terraform-pr/compare/v1.11.0...v1.12.0) (2026-11-29)
+
+
+### Features
+
+* automerge Terraform lock file maintenance when the plans allow it ([#55](https://github.com/oslokommune/reusable-terraform-pr/issues/55)) ([4cfecb4](https://github.com/oslokommune/reusable-terraform-pr/commit/4cfecb43a4ccb7fe153eab1053c10a06cfdd4e93))
+
 ## [1.11.0](https://github.com/oslokommune/reusable-terraform-pr/compare/v1.10.0...v1.11.0) (2026-11-23)
 
 Plan jobs are now limited to 40 at a time by default. A new PR that changes
